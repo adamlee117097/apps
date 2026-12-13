@@ -1,12 +1,21 @@
 # Status
 
-Last updated: 2026-11-26
+Last updated: 2026-12-13
 
 ## Current phase
 
 All the work that can be done on Linux is done and reviewed. **The next step
 needs the Mac**: Phase 2, the vertical slice's rendering and interface. The plan
 for the first session there is `MAC_SETUP.md`.
+
+**2026-12-13: a second research round** is in `RESEARCH.md` section 9. In
+short: no turn-based grid necromancer game was found on the iPhone App Store;
+pay-once tactics games there cost about $4 to $15; the "enemies that remember
+you" feature of one well-known game is patented until 2036, which matters for
+some campaign ideas; an App Store release will most likely be rated 13+, needs
+a privacy policy page and store pictures free of gore, and earns a badge for
+iPhone Duo screenshots; Xcode 27.2 is still the current release (27.3 is a
+release candidate). No code or rule changed.
 
 ## Working environment
 
@@ -123,6 +132,13 @@ part-way.
 4. How much free disk space does the Mac have, and which macOS version? (Claude
    Code will check both when it runs there.)
 5. Do you own an Apple Pencil (USB-C), and is the phone on iOS 27.2 or later?
+6. **New on 2026-12-13, none urgent** (`RESEARCH.md` 9.3 to 9.5): which price
+   model for the eventual release: pay once, or free first chapters with one
+   unlock? Should the seller name on the store be your own legal name (an
+   individual account) or a company? The campaign ideas in which enemies change because of earlier
+   battles (GDD 14.6) should be seen by a patent lawyer before a paid release;
+   are you willing to do that later, or would you prefer the world to react
+   through villages and bodies only?
 
 ## Things a future session should know
 

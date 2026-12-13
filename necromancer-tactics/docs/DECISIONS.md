@@ -280,6 +280,26 @@ second agent checked the findings; the tests are the check.
 - Tests: 124, up from 112. A measuring run is built into the tests
   (`NECRO_SWEEP=1000 swift test --filter BattlesEndTests`).
 
+## 2026-12-13: Second research round
+
+- Adam asked for more research. Findings are in `RESEARCH.md` section 9. Every
+  quotation there is checked by script against the page it cites.
+- **No decision was changed.** Engine, rules and the vertical slice stand.
+- **New caution, flagged and not decided:** three campaign proposals have
+  enemies that change in response to earlier events (GDD 14.6 "The enemy
+  adapts" and "Factions remember", and the rival undead lord in 15.2). A
+  United States patent covers a pattern of that kind (`RESEARCH.md` 9.4, first
+  claim read first-hand). They should go to a patent lawyer before a paid
+  release builds them. None is in the vertical slice. This is not legal
+  advice.
+- **Working assumptions for the release, not yet decisions:** age rating 13+;
+  no analytics and no third-party code, so the privacy label can say no data
+  is collected; store pictures without gore; iPhone Duo screenshots supplied.
+- **Xcode:** stay on 27.2 until 27.3 is final, then prefer 27.3 for its
+  scripted hinge control in tests.
+- `patents.google.com` was added to the cloud environment's allowed hosts,
+  with Adam's approval, to read the patent.
+
 ## Gates
 
 | Gate | Status | Date | Outcome |

@@ -955,6 +955,21 @@ Art notes are in `ART_PIPELINE.md` section 6.
   Dominion, Gravespeaker) are unaffected.
 - **The title, again.** A necromancer game called *Undead Horde* is already on
   the App Store. The title should avoid "Horde" as well.
+- **Enemies that change because of what the player did (added 2026-12-13).**
+  A well-known game's system, in which enemy characters are promoted and
+  changed by the player's encounters with other enemies, is patented in the
+  United States, listed as active until 2036 (`RESEARCH.md` 9.4, first claim
+  read first-hand). **This is not legal advice and no view is given on whether
+  anything here would infringe.** Three proposals in this document have enemies
+  that change in response to earlier events and should be put to a patent
+  lawyer before a commercial release builds them: "The enemy adapts" and
+  "Factions remember" in 14.6, and the rival undead lord in 15.2. None is in
+  the vertical slice. Ranks, names and memory for the player's **own** undead
+  are about units the player controls, which is not the pattern the claim
+  describes.
+- **Store pictures.** Apple requires screenshots and previews to suit a 4+
+  rating even when the game is rated higher (`RESEARCH.md` 9.5). Burning and
+  holy kills must read clearly in play without gore.
 - **Tone.** *Overlord* includes comedy built on its particular characters. That
   is theirs. Whether this game has humour at all is Adam's call.
 

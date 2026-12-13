@@ -719,6 +719,9 @@ guidance in 7.2 was read first-hand.
 
 ### 7.1 What each game does
 
+**Updated 2026-12-13:** several rows below were re-checked against pages read
+first-hand. Where section 9.1 and this table differ, 9.1 is the better source.
+
 | Game | Finding | Source quality |
 |---|---|---|
 | Fire Emblem Heroes (mobile) | A unit is dragged onto its target to attack; the publisher describes easy touch and drag controls and maps that fit in the palm of the hand. | Excerpt of fire-emblem-heroes.com/en/system |
@@ -1039,7 +1042,8 @@ unverified and it has no hinge or fold-layout API.
 7. **Mac mini.** Adam's M4 Mac mini (2024) is on Apple's compatibility lists.
    Still to check on the Mac: the installed macOS version and free disk space
    (`MAC_SETUP.md` section 1). The drive is probably 256 GB.
-8. **Reference-game findings are weakly sourced** (section 7).
+8. **Reference-game findings are weakly sourced** (section 7). Reduced on
+   2026-12-13: see 9.1 and 9.7 for what is now read first-hand and what is not.
 9. **Open portrait layout.** The open phone can be turned to portrait and
    orientation locking is unclear (3.1). The design has no layout for that pose
    yet.
@@ -1051,4 +1055,392 @@ unverified and it has no hinge or fold-layout API.
 3. Repository: stays in `necromancer-tactics/` inside `adamlee117097/apps`.
 4. Mac mini: M4, 16 GB, 2024 model. macOS version still to be checked.
 5. Apple Pencil and iOS version: not yet answered.
-6. Firmer reference-game research: not requested.
+6. Firmer reference-game research: not requested at the gate. Done later, on
+   2026-12-13, when Adam asked for more research (section 9).
+
+## 9. Second research round (added 2026-12-13)
+
+Adam asked for more research. This round did four things: replaced the weakly
+sourced reference-game findings in 7.1 with pages read first-hand, searched the
+App Store for games close to ours, read Apple's rules for an eventual App Store
+release, and checked whether anything in sections 1 to 3 has gone stale.
+
+Limits of this round, stated up front:
+
+- Game facts come from **Wikipedia** and from each game's **App Store page**.
+  Wikipedia is not a primary source; it is used for release facts and for
+  design history it attributes to named interviews. The games themselves were
+  not played.
+- App Store pages were read on 2026-12-13 from the United States store. Prices,
+  ratings and chart positions change.
+- "No such game was found" means none appeared in the searches listed in 9.2.
+  It is not proof that none exists.
+
+### 9.1 Reference games, re-checked (replaces rows of 7.1)
+
+| Game | Finding, with the words of the page | Page |
+|---|---|---|
+| Fire Emblem Heroes | "players control a team of up to four characters" on a small grid, and "The game strictly alternates between a player phase and an enemy phase every turn". A screenshot caption says the area highlighted in red shows "spaces within enemy attack range". This confirms the 7.1 rows on map size and the danger area. | <https://en.wikipedia.org/wiki/Fire_Emblem_Heroes> |
+| | Still on the App Store: free with in-app purchases, 4.8 stars from 131K ratings, rated 13+. | <https://apps.apple.com/us/app/fire-emblem-heroes/id1181774280> |
+| Into the Breach | "A version for iOS and Android mobile devices was published by Netflix in July 2022." The player responds to "enemy moves and actions that serve to telegraph their attacks". On pace: "Subset wanted each battle to be relatively short in terms of gameplay time" and "telegraphing the Vek's movements further helped to hasten the pace". | <https://en.wikipedia.org/wiki/Into_the_Breach> |
+| | Still on the App Store on 2026-12-13, which 7.1 could not confirm. The page says "Available exclusively for Netflix members" and "Enemy attacks are telegraphed in minimalistic, turn-based battles". Its subtitle is "8 x 8 tactical warfare". 4.8 stars from 6K ratings, rated 9+. | <https://apps.apple.com/us/app/into-the-breach/id1616542180> |
+| Advance Wars 1+2: Re-Boot Camp | Nintendo Switch only. Wikipedia reports that GameSpot "felt that lack of a rewind feature was a missed opportunity". Touch controls: still not established. | <https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp> |
+| Final Fantasy Tactics: War of the Lions | On the App Store for iPhone at $13.99 with no in-app purchases shown, 3.8 stars from 1.6K ratings, rated 9+. It is the lowest-rated of the premium tactics games in 9.3. The page was not read for why. | <https://apps.apple.com/us/app/final-fantasy-tactics-wotl/id446760220> |
+| Iratus: Lord of the Dead | A necromancer who makes "simple creatures, such as skeletons and zombies, from defeated foes". "The creatures gain experience in combat and special abilities are unlocked as they gain experience." Combat "is viewed from the side, as in". Living heroes "can be driven insane, at which point they may flee, turn against their teammates, or become more difficult to kill". Not found on the iPhone App Store (search "iratus"). | <https://en.wikipedia.org/wiki/Iratus:_Lord_of_the_Dead> |
+| Legend of Keepers | On the App Store at $6.99 with in-app purchases, 4.8 stars from 481 ratings, rated 13+, sold by Playdigious. This confirms the 7.1 row that it reached iOS. | <https://apps.apple.com/us/app/legend-of-keepers/id6444660338> |
+| Slay the Spire | "An iOS version was released in June 2020". On the App Store at $9.99 with no in-app purchases shown, 4.3 stars from 3.3K ratings. | <https://en.wikipedia.org/wiki/Slay_the_Spire> <https://apps.apple.com/us/app/slay-the-spire/id1491530147> |
+| XCOM 2 | "An iOS version was released by Feral Interactive on November 5, 2020." On the App Store at $14.99, 4.4 stars from 1.2K ratings, 10.9 GB. | <https://en.wikipedia.org/wiki/XCOM_2> <https://apps.apple.com/us/app/xcom-2-collection/id1288508230> |
+
+Other mechanics with a precedent, noted because the design touches them:
+
+- **Bodies on the battlefield annoyed some players when they got in the way.**
+  Darkest Dungeon added "corpses which affected combat positioning issues" in
+  Early Access; "Some Early Access players were dissatisfied with these
+  changes", and the studio "eventually opted to make them optional elements".
+  <https://en.wikipedia.org/wiki/Darkest_Dungeon> In our rules a corpse pile
+  does not block movement (GDD 3.3), so the complaint as described should not
+  apply. Inference, not tested with players.
+- **A cap that pushes towards a small army.** Warcraft III's upkeep meant that
+  "producing units over certain amounts will decrease the amount of gold one
+  can earn, compelling players to focus on playing with a limited number of
+  units". <https://en.wikipedia.org/wiki/Warcraft_III:_Reign_of_Chaos> Our
+  command cap must not read as that kind of penalty: design principle 2 is
+  that it feels like an army.
+- **Flanking.** In Triangle Strategy "two characters placed on opposite sides
+  of an enemy will attack the unit from both sides during the same turn, while
+  an attack from behind or above the enemy will result in increased damage
+  dealt". <https://en.wikipedia.org/wiki/Triangle_Strategy> We have no facing
+  or flanking rule. A pincer bonus would reward surrounding with many bodies,
+  which suits an army. Idea only; not proposed for the vertical slice.
+- **Troops attached to a leader.** Fire Emblem: Three Houses lets the player
+  "hire Battalions, additional troops that can support a chosen unit".
+  <https://en.wikipedia.org/wiki/Fire_Emblem:_Three_Houses> One way to show
+  more bodies than there are units to move.
+- **Permanent death.** "If these characters fall in combat, the character is
+  considered dead for the remainder of the game."
+  <https://en.wikipedia.org/wiki/Permadeath> Our undead reverse this: a fallen
+  minion can be raised again (GDD 15.2).
+
+### 9.2 Is there already a turn-based grid necromancer game on the iPhone?
+
+**None was found.** Method: the App Store's own web search
+(`https://apps.apple.com/us/iphone/search?term=...`) with these terms:
+necromancer, necromancer tactics, necromancer strategy grid, necromancer
+roguelike, necromancy turn based, undead army, undead tactics, skeleton army
+tactics, raise the dead strategy, lich king strategy, dark lord tactics rpg,
+dungeon keeper villain, overlord, iratus, necrosmith, the unliving, undead
+horde 2, tactics rpg, turn-based tactics, grid strategy rpg premium. The store
+pages of the closest results were then read.
+
+Every necromancer game found is real-time action, an idle or auto-battler, or
+a survival game:
+
+| Game | What its page says it is | Price | Page |
+|---|---|---|---|
+| Undead Horde | Action, see 7.7 | $5.99 | <https://apps.apple.com/us/app/undead-horde/id1388267373> |
+| Undead Horde 2: Necropolis | "a necromantic action game with elements from RPG, strategy and hack'n'slash"; "Command undead armies of over 100 units"; "Raise undead warriors of your choosing from enemy remains". 4.2 stars from 38 ratings. | $9.99 | <https://apps.apple.com/us/app/undead-horde-2-necropolis/id6446172317> |
+| Necromancer: Undead Legion RPG | Real-time waves: "Raise a skeleton where it fell, or wait for the horde to close in and detonate it." Bosses can be bound and carried over. Released 2026, one developer. "Buy once and the whole game is yours" with optional purchases. | $4.19 | <https://apps.apple.com/us/app/necromancer-undead-legion-rpg/id6819219526> |
+| NecromancerRPG | "Raise the monsters you defeat and lead them as your own undead army." Auto-attack battles. | Free, in-app purchases | <https://apps.apple.com/us/app/necromancerrpg/id1665659514> |
+| Necromancer's Rise | "cinematic auto-battles"; "idle progression with a real tactical core". Front and back rows, no grid movement described. | Free, in-app purchases | <https://apps.apple.com/us/app/necromancers-rise/id6815154648> |
+| NecroCrafter: Undead Roguelike | Action: "Your army tanks and kills. You stay weak on purpose". Bodies are harvested for bone, blood and flesh. | Free, in-app purchases | <https://apps.apple.com/us/app/necrocrafter-undead-roguelike/id6834069615> |
+| Necro - Roguelike RPG | "Defeat various monsters in the game, resurrect them to form your own army". Timed stages. 4.5 stars from 661 ratings. | Free, in-app purchases | <https://apps.apple.com/us/app/necro-roguelike-rpg/id6504748079> |
+| God of the Dead | "action-packed rogue-lite game" with waves. 2 ratings. | Free | <https://apps.apple.com/us/app/god-of-the-dead/id6670269822> |
+
+Not read beyond their search listing: Idle Necromancer, Spiritbone: Idle
+Necromancer, Necro Survival, Little Necromancer, Rise of Necromancer, Necro
+Hero, Grave Rush, Necro-Smith, Necromancer: Frost and Flame. Their names and
+subtitles describe idle, survival or action games. Unverified beyond that.
+
+Turn-based grid tactics games do exist on the iPhone, but none found has a
+necromancer lead or raising the dead as its core. The two closest in form are
+recent, small and free to start:
+
+- Dark Tactics: Pixel Battle: "a turn-based tactics game with pixel-art battles
+  on a grid", and "Every attack shows its forecast first".
+  <https://apps.apple.com/us/app/dark-tactics-pixel-battle/id6808929148>
+- VeydraTactics: "Chapters 1–3 are free. A one-time in-app purchase unlocks
+  chapters 4–40".
+  <https://apps.apple.com/us/app/veydratactics-tactical-rpg/id6837956341>
+- MELS: Zombie Tactics RPG has "Three fighters on a grid" and capturing enemies
+  instead of killing them, but the player fights the zombies and cures them.
+  <https://apps.apple.com/us/app/mels-zombie-tactics-rpg/id6751473055>
+
+What this means (inference):
+
+- The combination "necromancer + turn-based grid tactics" looks open on the
+  iPhone. The theme itself is crowded with free action and idle games, so the
+  name, icon and first screenshot must say *tactics* at a glance.
+- "Raise the enemies you defeat" is a common selling line. It will not set us
+  apart by itself. What none of the pages read claims: a fight over the bodies
+  themselves, with an enemy that denies them. That is our stated core.
+- Reviewers compare Undead Horde 2 to the *Overlord* games in their own words
+  ("This game reminds me of the Overlord games",
+  <https://apps.apple.com/us/app/undead-horde-2-necropolis/id6446172317>), so
+  that comparison will be made about us too. It is one more reason to keep our names and look our own.
+
+### 9.3 What premium turn-based games charge on the iPhone
+
+Read from each store page on 2026-12-13 (United States store).
+
+| Game | Price | In-app purchases shown | Stars (ratings) | Age | Page |
+|---|---|---|---|---|---|
+| XCOM 2 Collection | $14.99 | No | 4.4 (1.2K) | 18+ | <https://apps.apple.com/us/app/xcom-2-collection/id1288508230> |
+| Final Fantasy Tactics: WotL | $13.99 | No | 3.8 (1.6K) | 9+ | <https://apps.apple.com/us/app/final-fantasy-tactics-wotl/id446760220> |
+| Banner Saga | $9.99 | No | 4.8 (2.1K) | 13+ | <https://apps.apple.com/us/app/banner-saga/id911006986> |
+| Slay the Spire | $9.99 | No | 4.3 (3.3K) | 13+ | <https://apps.apple.com/us/app/slay-the-spire/id1491530147> |
+| Templar Battleforce Elite | $9.99 | No | 4.7 (74) | not noted | <https://apps.apple.com/us/app/templar-battleforce-elite/id991176888> |
+| Undead Horde 2: Necropolis | $9.99 | No | 4.2 (38) | 13+ | <https://apps.apple.com/us/app/undead-horde-2-necropolis/id6446172317> |
+| Ash of Gods: Redemption | $9.49 | No | 4.7 (26) | 13+ | <https://apps.apple.com/us/app/ash-of-gods-redemption/id6737623223> |
+| Wargroove 2: Pocket Edition | $8.99 | No | 3.4 (66) | 9+ | <https://apps.apple.com/us/app/wargroove-2-pocket-edition/id6479699074> |
+| Legend of Keepers | $6.99 | Yes | 4.8 (481) | 13+ | <https://apps.apple.com/us/app/legend-of-keepers/id6444660338> |
+| Undead Horde | $5.99 | No | 4.5 (188) | 13+ | <https://apps.apple.com/us/app/undead-horde/id1388267373> |
+| Warbits Plus | $4.99 | No | 4.8 (179) | not noted | <https://apps.apple.com/us/app/warbits-plus/id1477425198> |
+| Hoplite | $3.99 | No | 4.7 (793) | not noted | <https://apps.apple.com/us/app/hoplite/id782438457> |
+
+- Pay-once turn-based games on the iPhone sit between about $4 and $15. Games
+  from one small studio cluster at $4 to $10.
+- The free-to-start games have far more ratings (Fire Emblem Heroes 131K,
+  Warhammer 40,000: Tacticus 49K
+  <https://apps.apple.com/us/app/warhammer-40-000-tacticus/id1599937506>).
+  Rating counts are not sales figures. No sales or revenue data was found, and
+  none is claimed here.
+- A middle route exists: free first chapters, one purchase to unlock the rest
+  (VeydraTactics above).
+- Being a paid game does not shield a studio from copies. Vampire Survivors'
+  mobile versions "were fast-tracked for development in response to a number of
+  clones that appeared on mobile app stores with stolen code and assets from
+  the original game", and "the mobile versions are free-to-play with optional
+  ads". <https://en.wikipedia.org/wiki/Vampire_Survivors>
+- Players of Undead Horde 2 praise the pay-once model in reviews: "It doesn’t
+  paywall you since it’s a paid game".
+  <https://apps.apple.com/us/app/undead-horde-2-necropolis/id6446172317>
+
+No price is recommended yet. That is a decision for after GATE 3, when there
+is a game to judge.
+
+### 9.4 A patent to stay clear of: enemies that remember the player
+
+Our design has enemy heroes who are named, and lieutenants who remember
+(GDD 14 and 15). *Middle-earth: Shadow of Mordor* has a well-known feature of
+this kind, and it is patented.
+
+- The patent is US 10,926,179 B2, "Nemesis characters, nemesis forts, social
+  vendettas and followers in computer games", assigned to Warner Bros
+  Entertainment Inc. Google Patents lists it as "Active , expires 2036-08-11"
+  and warns that this status "is an assumption and is not a legal conclusion".
+  <https://patents.google.com/patent/US10926179B2/en>
+- Its first claim, in outline: a game with a player-controlled avatar and a
+  first computer-controlled character that opposes it; "detecting, by the
+  processor, occurrence of a predefined one of the game events involving an
+  interaction between the avatar and the first non-player character"; then
+  changing the parameters of a **second** computer-controlled opponent "based on
+  the detecting"; and "outputting, to an output device, an indication of the
+  second character parameters that are changed by the changing". (same page)
+- Dependent claims add, among other things, a faction that "is a ranked
+  hierarchy of the non-player characters in which ranks are positively
+  correlated with game playing power", and "selecting dialog" for a character
+  based on the event. (same page)
+- The same page lists later filings in the same family (US 11,660,540 B2 and
+  US 12,201,908 B2). They were not read.
+- Wikipedia describes the feature as one that lets non-player characters
+  "remember their prior interactions with Talion and react accordingly in
+  subsequent encounters".
+  <https://en.wikipedia.org/wiki/Middle-earth:_Shadow_of_Mordor>
+
+**This is not legal advice, and no opinion is given on whether any design
+would infringe.** Claude is not a lawyer and only the first claim and a few
+dependent claims were read. What can be said plainly:
+
+- The pattern the first claim describes is: something happens between the
+  player and one enemy, and the game then changes a *different* enemy because
+  of it and shows the player that change. An enemy hierarchy whose members are
+  promoted after the player loses to one of them is the textbook case.
+- Parts of our design do not have that shape: undead ranks belong to the
+  player's own units, and a raised hero keeping its name is about a unit the
+  player controls. The claims read are about characters that "automatically
+  oppose" the player's avatar.
+  <https://patents.google.com/patent/US10926179B2/en>
+- Parts that should be put to a lawyer before a commercial release builds
+  them, because enemies change in response to earlier events: "The enemy
+  adapts" and "Factions remember" in GDD 14.6 (enemy parties change with a
+  campaign score, and a faction's remaining forces fight differently after its
+  dead are spared or raised), and the rival undead lord in GDD 15.2. Whether a
+  change driven by a campaign-wide score falls inside or outside the claim is
+  exactly the kind of question Claude cannot answer. None of these is in the
+  vertical slice.
+- Apple's rules point the same way: "Don’t use protected third-party material
+  such as trademarks, copyrighted works, or patented ideas in your app without
+  permission". <https://developer.apple.com/app-store/review/guidelines/>
+
+Recommendation: build nothing differently now, since the slice has none of
+this. Before the campaign layer in GDD 14.6 is built for a paid release, have
+a patent lawyer look at it together with this patent and its two later family
+members. The cheapest safe direction, if one is wanted without a lawyer, is to
+let the world react through places and resources (villages held, bodies
+available, ground blessed) and not through changes to enemy characters. That
+is a design suggestion, not a legal finding.
+
+### 9.5 What an App Store release will need (read from Apple)
+
+None of this blocks the vertical slice. It is recorded so that the eventual
+release (GATE 2 answer) holds no surprises.
+
+**Membership and money**
+
+- "The Apple Developer Program annual fee is 99 USD".
+  <https://developer.apple.com/support/enrollment/>
+- An individual's legal name is shown on the store: "If you’re an individual or
+  sole proprietor/single-person business, your personal legal name will be
+  listed as the seller on the App Store." (same page) A company name as seller
+  needs an organisation enrolment, and "your organization must be a legal
+  entity". (same page)
+- Commission: the Small Business Program "features a reduced commission rate of
+  15% on paid apps and Apple In-App Purchases". "Existing developers who made
+  up to 1 million USD in proceeds in the prior calendar year for all their
+  apps, as well as developers new to the App Store, can qualify".
+  <https://developer.apple.com/app-store/small-business-program/> The page was
+  not read for how to apply.
+- Price: "Choose from up to 800 price points by default", and one base price
+  can be used "as the basis for automatically generating prices across the
+  other 174 storefronts and 43 currencies".
+  <https://developer.apple.com/help/app-store-connect/manage-app-pricing/set-a-price>
+- European Union: "Apps without trader status will be removed from the App
+  Store in the European Union (EU) until trader status is provided and
+  verified". <https://developer.apple.com/news/upcoming-requirements/> What
+  trader status requires of an individual was not read.
+
+**iPhone Duo on the store page**
+
+Source: <https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications>
+
+- The page lists iPhone Duo screenshot sizes: 1398 × 2034 pixels for the outer
+  display and 2007 × 2853 pixels for the inner display, each also in landscape.
+  This is the same page and the same figure as in 6.1. The inner size still
+  differs from the hardware spec, so risk 2 in 8.4 stays open until it is
+  measured in the simulator.
+- "Starting in April 2027, screenshots will be required for any app using the
+  iOS 27.1 SDK or later."
+- "When you submit iPhone Duo screenshots in App Store Connect, your App Store
+  product page will display a badge to let people know your app is made for
+  iPhone Duo."
+- Screenshots must show the game: "Screenshots should show the app in use, and
+  not merely the title art, login page, or splash screen."
+  <https://developer.apple.com/app-store/review/guidelines/>
+
+**Age rating**
+
+Sources: <https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions>
+and <https://developer.apple.com/help/app-store-connect/manage-app-information/set-an-app-age-rating>
+
+- The rating is calculated from a questionnaire: "To determine the age rating
+  of your app, respond to the age rating questionnaire in App Store Connect."
+- The tiers are 4+, 9+, 13+, 16+ and 18+. The 9+ tier allows "Infrequent
+  cartoon or fantasy violence" and "Infrequent horror or fear themes". The 13+
+  tier allows "Frequent cartoon or fantasy violence" and "Frequent horror or
+  fear themes".
+- Apple defines the terms. Cartoon or fantasy violence is "Physical conflict or
+  harm of an exaggerated or fantastical nature that can easily be distinguished
+  from real life." Horror themes "May include: supernatural or psychological
+  elements; body horror; or fear of the unknown, isolation, or death."
+- Inference: a game about raising corpses and fighting every turn will most
+  likely be rated **13+**, the same as both Undead Horde games (9.3). Burning
+  bodies and holy executions drawn in gory detail could push it higher; that
+  is a reason to keep the art stylised.
+- Store images have a stricter rule than the game: screenshots and previews
+  must "adhere to a 4+ age rating even if your app is rated higher", for
+  example "select images that don’t depict a gruesome death".
+  <https://developer.apple.com/app-store/review/guidelines/> Our marketing
+  pictures cannot lean on gore.
+- "An Unrated app can’t be published on the App Store."
+
+**Privacy**
+
+- Privacy answers are "required to submit new apps and app updates to the App
+  Store", and they cover "third-party partners whose code you integrate into
+  your app". <https://developer.apple.com/app-store/app-privacy-details/> Our
+  rules package and app use no third-party code so far, which keeps this
+  simple. Undead Horde's page declares that no data is collected (7.7); the
+  same is achievable for us if we add no analytics.
+- "All apps must include a link to their privacy policy in the App Store
+  Connect metadata field and within the app in an easily accessible manner."
+  <https://developer.apple.com/app-store/review/guidelines/> So a privacy
+  policy page is needed even for a game that collects nothing.
+
+**Accessibility labels**
+
+Source: <https://developer.apple.com/help/app-store-connect/manage-app-accessibility/overview-of-accessibility-nutrition-labels>
+
+- "The labels appear on the app product page and will help users understand if
+  they can use a feature like VoiceOver or Larger Text to complete common tasks
+  in the app."
+- Voluntary now, mandatory later: "providing these labels will be voluntary to
+  start", but "over time, you’ll be required to share accessibility support
+  details to submit new apps".
+- The bar for claiming a feature is high: "users must be able to complete all
+  of the common tasks of your app using that feature."
+- Inference: the labels most within reach for a turn-based game are
+  Differentiate Without Color Alone, Sufficient Contrast, Reduced Motion and
+  Larger Text, because nothing in a turn-based game depends on timing. The GDD
+  already asks that team and state are never shown by colour alone. VoiceOver
+  for a tactics grid is a large piece of work and is not promised.
+
+**Testing and review**
+
+- TestFlight needs the paid program (2.2). With it, "You can also invite up to
+  10,000 external testers", after the first build is "approved by App Review
+  for TestFlight". <https://developer.apple.com/testflight/>
+- "Demos, betas, and trial versions of your app don’t belong on the App Store –
+  use TestFlight instead."
+  <https://developer.apple.com/app-store/review/guidelines/>
+- Copying: "Don’t simply copy the latest popular app on the App Store, or make
+  some minor changes to another app’s name or UI and pass it off as your own."
+  (same page) Our references are inspiration only (GDD 15.6).
+- If random paid items were ever added: "Apps offering “loot boxes” or other
+  mechanisms that provide randomized virtual items for purchase must disclose
+  the odds". (same page) None are planned.
+- **AI-made art.** The words "AI" and "generative" were searched for in the
+  App Review Guidelines as read on 2026-12-13. They appear in rules about apps
+  that let *users* generate content and about sharing personal data with
+  third-party AI. No rule was found there that requires a game to disclose
+  that its own art was made with a generator. This covers that one page only;
+  the Program License Agreement was not read. Google's terms for the generator
+  are in `ART_PIPELINE.md`.
+
+### 9.6 Freshness check (2026-12-13)
+
+Source: <https://developer.apple.com/news/releases/>
+
+- The newest entries are release candidates dated December 7, 2026: "Xcode
+  27.3 RC (27C47)" and "iOS 27.3 RC (24C65)". A release candidate is not the
+  final release, so **Xcode 27.2 is still the current release** and the
+  recommendation in 2.1 stands. Xcode 27.3 will probably be final within days
+  or weeks (inference from the RC label, no date is published on the page).
+- The Xcode 27.3 notes were re-read. Two items matter to us, both already
+  recorded in `MAC_SETUP.md` from the beta: "Previews now render correctly on
+  iPhone Duo." and "`XCUIAutomation` supports setting the hinge angle on iPhone
+  Duo with a new `XCUIHinge` class."
+  <https://developer.apple.com/documentation/xcode-release-notes/xcode-27_3-release-notes>
+  The page as read is still headed "beta 2", so whether the RC changed either
+  item is unverified.
+- When 27.3 is final it is the better choice for the Mac, because the second
+  item gives a scripted way to fold the simulated phone in tests. Until then,
+  27.2.
+- The iOS 27.3 notes as read contain nothing about iPhone Duo, SpriteKit,
+  folding or Apple Pencil.
+  <https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_3-release-notes>
+- Upload rule today: "Apps uploaded to App Store Connect must be built with
+  Xcode 26 or later". <https://developer.apple.com/news/upcoming-requirements/>
+  We are far ahead of it.
+
+### 9.7 What this round changes
+
+1. Risk 8 in 8.4 (weakly sourced reference games) is reduced: the map size,
+   danger area, telegraphed enemy moves, Netflix availability and the iOS
+   releases are now read first-hand. Still not established: touch controls on
+   the Switch games, and Into the Breach's undo rules.
+2. No direct competitor was found for the core idea (9.2).
+3. A new caution on enemies that change because of earlier events (9.4),
+   carried into GDD 15.6.
+4. The likely age rating is 13+, store pictures must be free of gore, a privacy
+   policy page will be needed, and iPhone Duo screenshots earn a badge (9.5).
+5. Nothing found changes the engine choice, the rules or the vertical slice.

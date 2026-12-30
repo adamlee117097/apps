@@ -1,0 +1,17 @@
+// frictionless closed circuit, 1-D along arc length. Reports energy error as equivalent head (metres): dE/(m g). 1 simulated hour.
+const g=9.81,L=800,P=2*Math.PI/L; const h=s=>15+9*Math.cos(P*s)+4*Math.cos(3*P*s)+2*Math.cos(7*P*s); const hp=s=>-P*(9*Math.sin(P*s)+12*Math.sin(3*P*s)+14*Math.sin(7*P*s));
+let hmin=1e9,hmax=-1e9; for(let i=0;i<8000;i++){const y=h(i/10);hmin=Math.min(hmin,y);hmax=Math.max(hmax,y);}
+// tables (Float32, 0.5 m)
+const mk=(ds,bias)=>{const n=Math.round(L/ds),H=new Float32Array(n+1),S=new Float32Array(n+1); for(let i=0;i<=n;i++){H[i]=h(i*ds);S[i]=hp(i*ds);} return {n,ds,H,S};};
+const tb=mk(0.5); const mod=s=>((s%L)+L)%L;
+const slopeAn=hp; const slopeLerp=s=>{s=mod(s);const f=s/tb.ds,i=Math.min(f|0,tb.n-1);return tb.S[i]+(tb.S[i+1]-tb.S[i])*(f-i);}; const slopeFD=s=>{s=mod(s);const f=s/tb.ds,i=Math.min(f|0,tb.n-1);return (tb.H[i+1]-tb.H[i])/tb.ds;}; const slopeNearest=s=>tb.S[Math.min((mod(s)/tb.ds)|0,tb.n-1)];
+const Hlerp=s=>{s=mod(s);const f=s/tb.ds,i=Math.min(f|0,tb.n-1);return tb.H[i]+(tb.H[i+1]-tb.H[i])*(f-i);};
+const I={ explicitEuler:(st,a,dt)=>{const ac=a(st.s);st.s+=st.v*dt;st.v+=ac*dt;}, semiImplicit:(st,a,dt)=>{st.v+=a(st.s)*dt;st.s+=st.v*dt;}, verletKDK:(st,a,dt)=>{st.v+=a(st.s)*dt/2;st.s+=st.v*dt;st.v+=a(st.s)*dt/2;}, midpointEuler:(st,a,dt)=>{const ac=a(st.s);st.s+=st.v*dt+ac*dt*dt/2;st.v+=ac*dt;},
+ rk4:(st,a,dt)=>{const s=st.s,v=st.v,k1=a(s),k2=a(s+v*dt/2),k3=a(s+v*dt/2+k1*dt*dt/4),k4=a(s+v*dt+k2*dt*dt/2);st.s=s+v*dt+dt*dt/6*(k1+k2+k3);st.v=v+dt/6*(k1+2*k2+2*k3+k4);} };
+function run(name,slope,dt,T=3600){ const st={s:0,v:3}; const a=s=>-g*slope(s); const E0=h(0)+4.5/g; let mx=0; const n=Math.round(T/dt); let sum=0,cnt=0,first=0,fc=0; for(let i=0;i<n;i++){ I[name](st,a,dt); const e=h(st.s)+st.v*st.v/(2*g)-E0; const ae=Math.abs(e); if(ae>mx)mx=ae; if(i<n*0.05){first+=e;fc++;} if(i>=n*0.95){sum+=e;cnt++;} if(!isFinite(e)||ae>1e4)return {max:'blowup',drift:'blowup'}; if(st.s>L*1e6||st.v>500)return {max:'>'+mx.toFixed(0),drift:'runaway at t='+(i*dt).toFixed(0)+'s'};} return {max:+mx.toFixed(4),drift:+(sum/cnt-first/fc).toFixed(4),laps:+(st.s/L).toFixed(1)}; }
+console.log('height range',(hmax-hmin).toFixed(2),'m; start v=3 m/s at top; total head above lowest point',(h(0)-hmin+4.5/g).toFixed(2),'m');
+for(const dt of [1/240,1/120,1/60,1/30,1/15,8/60]){ for(const k in I) console.log(('dt=1/'+(1/dt).toFixed(1)).padEnd(10),k.padEnd(15),JSON.stringify(run(k,slopeAn,dt))); }
+console.log('--- table-derived slope, semi-implicit & verlet'); for(const [n,f] of [['lerpSlope',slopeLerp],['finiteDiffOfHeight',slopeFD],['nearestSlope',slopeNearest]]) for(const dt of [1/120,1/60,1/30]) for(const k of ['semiImplicit','verletKDK']) console.log(('1/'+Math.round(1/dt)).padEnd(6),k.padEnd(13),n.padEnd(20),JSON.stringify(run(k,f,dt)));
+// energy-derived speed: v = sqrt(2(E-gh)) , s+=v dt ; zero drift by construction, check lap time vs reference
+function lapT(step,dt){const st={s:0,v:3};let t=0; while(st.s<L){step(st,dt);t+=dt;} return t-(st.s-L)/st.v;}
+const an=s=>-g*hp(s); console.log('lap time ref (rk4 1/2000):',lapT((st,dt)=>I.rk4(st,an,dt),1/2000).toFixed(4)); for(const dt of [1/120,1/60,1/30,8/60]) console.log('dt=1/'+(1/dt).toFixed(1),'lap time semiImplicit',lapT((st,d)=>I.semiImplicit(st,an,d),dt).toFixed(4),'verlet',lapT((st,d)=>I.verletKDK(st,an,d),dt).toFixed(4),'energy-derived v',lapT((st,d)=>{const E=h(0)*g+4.5; st.s+=st.v*d; st.v=Math.sqrt(Math.max(0.01,2*(E-g*h(st.s))));},dt).toFixed(4));

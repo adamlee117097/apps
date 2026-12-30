@@ -1,0 +1,55 @@
+height range 30.00 m; start v=3 m/s at top; total head above lowest point 30.46 m
+dt=1/240.0 explicitEuler   {"max":1.9284,"drift":1.8302,"laps":70.4}
+dt=1/240.0 semiImplicit    {"max":0.0091,"drift":-0.0001,"laps":64.2}
+dt=1/240.0 verletKDK       {"max":0,"drift":0,"laps":64.2}
+dt=1/240.0 midpointEuler   {"max":0.963,"drift":0.9107,"laps":67.9}
+dt=1/240.0 rk4             {"max":0,"drift":0,"laps":64.2}
+dt=1/120.0 explicitEuler   {"max":3.8694,"drift":3.6719,"laps":74.4}
+dt=1/120.0 semiImplicit    {"max":0.0182,"drift":-0.0001,"laps":64.2}
+dt=1/120.0 verletKDK       {"max":0,"drift":0,"laps":64.2}
+dt=1/120.0 midpointEuler   {"max":1.9335,"drift":1.8303,"laps":70.4}
+dt=1/120.0 rk4             {"max":0,"drift":0,"laps":64.2}
+dt=1/60.0  explicitEuler   {"max":7.7606,"drift":7.3458,"laps":80.7}
+dt=1/60.0  semiImplicit    {"max":0.0363,"drift":-0.0002,"laps":64.2}
+dt=1/60.0  verletKDK       {"max":0.0001,"drift":0,"laps":64.2}
+dt=1/60.0  midpointEuler   {"max":3.8802,"drift":3.6721,"laps":74.4}
+dt=1/60.0  rk4             {"max":0,"drift":0,"laps":64.2}
+dt=1/30.0  explicitEuler   {"max":15.5176,"drift":14.6592,"laps":90.5}
+dt=1/30.0  semiImplicit    {"max":0.0726,"drift":-0.0005,"laps":64.2}
+dt=1/30.0  verletKDK       {"max":0.0005,"drift":0,"laps":64.2}
+dt=1/30.0  midpointEuler   {"max":7.8015,"drift":7.3459,"laps":80.7}
+dt=1/30.0  rk4             {"max":0,"drift":0,"laps":64.2}
+dt=1/15.0  explicitEuler   {"max":30.8657,"drift":29.23,"laps":106.2}
+dt=1/15.0  semiImplicit    {"max":0.1453,"drift":-0.001,"laps":64.2}
+dt=1/15.0  verletKDK       {"max":0.002,"drift":0,"laps":64.2}
+dt=1/15.0  midpointEuler   {"max":15.6062,"drift":14.6563,"laps":90.5}
+dt=1/15.0  rk4             {"max":0,"drift":0,"laps":64.2}
+dt=1/7.5   explicitEuler   {"max":61.7737,"drift":58.1864,"laps":130.6}
+dt=1/7.5   semiImplicit    {"max":0.2909,"drift":-0.002,"laps":64.2}
+dt=1/7.5   verletKDK       {"max":0.0079,"drift":0,"laps":64.2}
+dt=1/7.5   midpointEuler   {"max":31.0112,"drift":29.2088,"laps":106.1}
+dt=1/7.5   rk4             {"max":0,"drift":0,"laps":64.2}
+--- table-derived slope, semi-implicit & verlet
+1/120  semiImplicit  lerpSlope            {"max":0.0183,"drift":-0.0001,"laps":64.2}
+1/120  verletKDK     lerpSlope            {"max":0.0004,"drift":0,"laps":64.2}
+1/60   semiImplicit  lerpSlope            {"max":0.0365,"drift":-0.0003,"laps":64.2}
+1/60   verletKDK     lerpSlope            {"max":0.0005,"drift":0,"laps":64.2}
+1/30   semiImplicit  lerpSlope            {"max":0.0728,"drift":-0.0005,"laps":64.2}
+1/30   verletKDK     lerpSlope            {"max":0.0009,"drift":0,"laps":64.2}
+1/120  semiImplicit  finiteDiffOfHeight   {"max":0.0557,"drift":0.0343,"laps":64.3}
+1/120  verletKDK     finiteDiffOfHeight   {"max":0.0217,"drift":0.0073,"laps":64.3}
+1/60   semiImplicit  finiteDiffOfHeight   {"max":0.0695,"drift":0.0129,"laps":64.4}
+1/60   verletKDK     finiteDiffOfHeight   {"max":0.0437,"drift":-0.0064,"laps":64.4}
+1/30   semiImplicit  finiteDiffOfHeight   {"max":0.1533,"drift":0.0418,"laps":64.4}
+1/30   verletKDK     finiteDiffOfHeight   {"max":0.1321,"drift":-0.1088,"laps":63.5}
+1/120  semiImplicit  nearestSlope         {"max":0.092,"drift":0.002,"laps":64.3}
+1/120  verletKDK     nearestSlope         {"max":0.0739,"drift":0.002,"laps":64.3}
+1/60   semiImplicit  nearestSlope         {"max":0.1177,"drift":0.0131,"laps":64.3}
+1/60   verletKDK     nearestSlope         {"max":0.0814,"drift":0.013,"laps":64.3}
+1/30   semiImplicit  nearestSlope         {"max":0.1807,"drift":-0.0165,"laps":64.4}
+1/30   verletKDK     nearestSlope         {"max":0.1083,"drift":-0.0166,"laps":64.4}
+lap time ref (rk4 1/2000): 55.9885
+dt=1/120.0 lap time semiImplicit 55.9885 verlet 55.9885 energy-derived v 55.9885
+dt=1/60.0 lap time semiImplicit 55.9885 verlet 55.9885 energy-derived v 55.9885
+dt=1/30.0 lap time semiImplicit 55.9886 verlet 55.9886 energy-derived v 55.9884
+dt=1/7.5 lap time semiImplicit 55.9900 verlet 55.9900 energy-derived v 55.9875

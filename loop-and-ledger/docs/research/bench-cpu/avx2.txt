@@ -1,0 +1,217 @@
+BUILD avx2
+1280x720 guests=300 ground=1034 scenery=174 dirtyfrac=0.51
+   32-bit scalar key test                   med   2.68  min   2.65
+   32-bit SIMD mask                         med   0.56  min   0.55
+   32-bit RLE spans                         med   0.81  min   0.79
+   8-bit scalar key test + palette          med   2.48  min   2.42
+   8-bit SSE2 mask + palette                med   0.40  min   0.39
+   8-bit RLE spans + palette                med   0.94  min   0.92
+   cached ground + 32-bit RLE               med   0.65  min   0.64
+   cached ground + 8-bit SSE2 + palette     med   0.38  min   0.36
+   dirty 32px cells, 32-bit RLE             med   0.59  min   0.57
+   move+depth sort only                     med   0.00  min   0.00
+   palette expansion only                   med   0.23  min   0.22
+   2 threads: 32-bit RLE spans              med   0.56  min   0.42
+   2 threads: 8-bit SSE2 mask + palette     med   0.35  min   0.22
+   2 threads: cached ground + 32-bit RLE    med   0.42  min   0.35
+   4 threads: 32-bit RLE spans              med   0.47  min   0.43
+   4 threads: 8-bit SSE2 mask + palette     med   0.25  min   0.24
+   4 threads: cached ground + 32-bit RLE    med   0.35  min   0.32
+1280x720 guests=1000 ground=1034 scenery=174 dirtyfrac=0.90
+   32-bit scalar key test                   med   3.79  min   2.83
+   32-bit SIMD mask                         med   0.84  min   0.56
+   32-bit RLE spans                         med   1.18  min   0.85
+   8-bit scalar key test + palette          med   3.36  min   2.52
+   8-bit SSE2 mask + palette                med   0.42  min   0.39
+   8-bit RLE spans + palette                med   1.01  min   0.96
+   cached ground + 32-bit RLE               med   0.67  min   0.67
+   cached ground + 8-bit SSE2 + palette     med   0.38  min   0.36
+   dirty 32px cells, 32-bit RLE             med   0.83  min   0.80
+   move+depth sort only                     med   0.01  min   0.01
+   palette expansion only                   med   0.21  min   0.20
+   2 threads: 32-bit RLE spans              med   0.49  min   0.46
+   2 threads: 8-bit SSE2 mask + palette     med   0.25  min   0.24
+   2 threads: cached ground + 32-bit RLE    med   0.39  min   0.38
+   4 threads: 32-bit RLE spans              med   0.53  min   0.47
+   4 threads: 8-bit SSE2 mask + palette     med   0.27  min   0.27
+   4 threads: cached ground + 32-bit RLE    med   0.42  min   0.37
+1280x720 guests=5000 ground=1034 scenery=174 dirtyfrac=1.00
+   32-bit scalar key test                   med   3.96  min   3.86
+   32-bit SIMD mask                         med   0.93  min   0.83
+   32-bit RLE spans                         med   1.33  min   1.27
+   8-bit scalar key test + palette          med   3.40  min   3.36
+   8-bit SSE2 mask + palette                med   0.57  min   0.54
+   8-bit RLE spans + palette                med   1.42  min   1.38
+   cached ground + 32-bit RLE               med   1.20  min   1.16
+   cached ground + 8-bit SSE2 + palette     med   0.58  min   0.53
+   dirty 32px cells, 32-bit RLE             med   1.46  min   1.41
+   move+depth sort only                     med   0.02  min   0.02
+   palette expansion only                   med   0.24  min   0.21
+   2 threads: 32-bit RLE spans              med   0.76  min   0.74
+   2 threads: 8-bit SSE2 mask + palette     med   0.39  min   0.35
+   2 threads: cached ground + 32-bit RLE    med   0.67  min   0.64
+   4 threads: 32-bit RLE spans              med   0.89  min   0.76
+   4 threads: 8-bit SSE2 mask + palette     med   0.48  min   0.42
+   4 threads: cached ground + 32-bit RLE    med   0.77  min   0.68
+1280x720 guests=10000 ground=1034 scenery=174 dirtyfrac=1.00
+   32-bit scalar key test                   med   5.49  min   5.27
+   32-bit SIMD mask                         med   1.33  min   1.27
+   32-bit RLE spans                         med   1.96  min   1.88
+   8-bit scalar key test + palette          med   4.46  min   4.30
+   8-bit SSE2 mask + palette                med   0.77  min   0.73
+   8-bit RLE spans + palette                med   1.96  min   1.91
+   cached ground + 32-bit RLE               med   1.90  min   1.67
+   cached ground + 8-bit SSE2 + palette     med   0.79  min   0.71
+   dirty 32px cells, 32-bit RLE             med   2.38  min   2.33
+   move+depth sort only                     med   0.05  min   0.05
+   palette expansion only                   med   0.25  min   0.22
+   2 threads: 32-bit RLE spans              med   1.13  min   1.03
+   2 threads: 8-bit SSE2 mask + palette     med   0.61  min   0.47
+   2 threads: cached ground + 32-bit RLE    med   1.17  min   1.00
+   4 threads: 32-bit RLE spans              med   1.52  min   1.13
+   4 threads: 8-bit SSE2 mask + palette     med   0.76  min   0.59
+   4 threads: cached ground + 32-bit RLE    med   1.17  min   1.08
+1920x1080 guests=300 ground=2240 scenery=410 dirtyfrac=0.26
+   32-bit scalar key test                   med   6.17  min   5.89
+   32-bit SIMD mask                         med   1.28  min   1.17
+   32-bit RLE spans                         med   1.76  min   1.68
+   8-bit scalar key test + palette          med   5.69  min   5.39
+   8-bit SSE2 mask + palette                med   1.00  min   0.88
+   8-bit RLE spans + palette                med   2.08  min   1.97
+   cached ground + 32-bit RLE               med   1.38  min   1.24
+   cached ground + 8-bit SSE2 + palette     med   0.93  min   0.84
+   dirty 32px cells, 32-bit RLE             med   0.83  min   0.79
+   move+depth sort only                     med   0.00  min   0.00
+   palette expansion only                   med   0.54  min   0.49
+   2 threads: 32-bit RLE spans              med   1.21  min   0.91
+   2 threads: 8-bit SSE2 mask + palette     med   0.63  min   0.51
+   2 threads: cached ground + 32-bit RLE    med   0.76  min   0.68
+   4 threads: 32-bit RLE spans              med   1.36  min   1.28
+   4 threads: 8-bit SSE2 mask + palette     med   0.83  min   0.60
+   4 threads: cached ground + 32-bit RLE    med   0.94  min   0.80
+1920x1080 guests=1000 ground=2240 scenery=410 dirtyfrac=0.63
+   32-bit scalar key test                   med   6.10  min   5.95
+   32-bit SIMD mask                         med   1.26  min   1.16
+   32-bit RLE spans                         med   1.80  min   1.69
+   8-bit scalar key test + palette          med   5.85  min   5.42
+   8-bit SSE2 mask + palette                med   1.01  min   0.88
+   8-bit RLE spans + palette                med   2.19  min   2.02
+   cached ground + 32-bit RLE               med   1.46  min   1.35
+   cached ground + 8-bit SSE2 + palette     med   0.97  min   0.86
+   dirty 32px cells, 32-bit RLE             med   1.65  min   1.56
+   move+depth sort only                     med   0.01  min   0.01
+   palette expansion only                   med   0.50  min   0.50
+   2 threads: 32-bit RLE spans              med   1.28  min   0.98
+   2 threads: 8-bit SSE2 mask + palette     med   0.72  min   0.53
+   2 threads: cached ground + 32-bit RLE    med   1.00  min   0.90
+   4 threads: 32-bit RLE spans              med   1.18  min   1.02
+   4 threads: 8-bit SSE2 mask + palette     med   0.80  min   0.59
+   4 threads: cached ground + 32-bit RLE    med   0.89  min   0.80
+1920x1080 guests=5000 ground=2240 scenery=410 dirtyfrac=0.99
+   32-bit scalar key test                   med   7.08  min   6.95
+   32-bit SIMD mask                         med   1.58  min   1.45
+   32-bit RLE spans                         med   2.31  min   2.13
+   8-bit scalar key test + palette          med   6.59  min   6.27
+   8-bit SSE2 mask + palette                med   1.17  min   1.08
+   8-bit RLE spans + palette                med   2.58  min   2.48
+   cached ground + 32-bit RLE               med   1.94  min   1.82
+   cached ground + 8-bit SSE2 + palette     med   1.14  min   1.05
+   dirty 32px cells, 32-bit RLE             med   2.23  min   2.17
+   move+depth sort only                     med   0.03  min   0.03
+   palette expansion only                   med   0.52  min   0.50
+   2 threads: 32-bit RLE spans              med   1.86  min   1.29
+   2 threads: 8-bit SSE2 mask + palette     med   0.92  min   0.77
+   2 threads: cached ground + 32-bit RLE    med   1.45  min   1.19
+   4 threads: 32-bit RLE spans              med   1.76  min   1.30
+   4 threads: 8-bit SSE2 mask + palette     med   0.82  min   0.68
+   4 threads: cached ground + 32-bit RLE    med   1.33  min   1.11
+1920x1080 guests=10000 ground=2240 scenery=410 dirtyfrac=1.00
+   32-bit scalar key test                   med   8.61  min   8.32
+   32-bit SIMD mask                         med   1.86  min   1.80
+   32-bit RLE spans                         med   2.76  min   2.65
+   8-bit scalar key test + palette          med   7.83  min   7.41
+   8-bit SSE2 mask + palette                med   1.32  min   1.28
+   8-bit RLE spans + palette                med   3.10  min   2.95
+   cached ground + 32-bit RLE               med   2.50  min   2.41
+   cached ground + 8-bit SSE2 + palette     med   1.31  min   1.28
+   dirty 32px cells, 32-bit RLE             med   3.11  min   3.03
+   move+depth sort only                     med   0.05  min   0.05
+   palette expansion only                   med   0.53  min   0.50
+   2 threads: 32-bit RLE spans              med   2.03  min   1.82
+   2 threads: 8-bit SSE2 mask + palette     med   1.07  min   0.85
+   2 threads: cached ground + 32-bit RLE    med   1.76  min   1.36
+   4 threads: 32-bit RLE spans              med   2.26  min   2.13
+   4 threads: 8-bit SSE2 mask + palette     med   1.26  min   1.09
+   4 threads: cached ground + 32-bit RLE    med   2.01  min   1.48
+2560x1440 guests=300 ground=3864 scenery=715 dirtyfrac=0.16
+   32-bit scalar key test                   med  10.73  min  10.28
+   32-bit SIMD mask                         med   2.10  min   1.94
+   32-bit RLE spans                         med   2.99  min   2.94
+   8-bit scalar key test + palette          med  10.26  min  10.11
+   8-bit SSE2 mask + palette                med   1.75  min   1.61
+   8-bit RLE spans + palette                med   3.60  min   3.52
+   cached ground + 32-bit RLE               med   2.35  min   2.27
+   cached ground + 8-bit SSE2 + palette     med   1.66  min   1.49
+   dirty 32px cells, 32-bit RLE             med   0.91  min   0.86
+   move+depth sort only                     med   0.01  min   0.01
+   palette expansion only                   med   0.98  min   0.89
+   2 threads: 32-bit RLE spans              med   1.99  min   1.55
+   2 threads: 8-bit SSE2 mask + palette     med   1.21  min   0.97
+   2 threads: cached ground + 32-bit RLE    med   1.50  min   1.18
+   4 threads: 32-bit RLE spans              med   2.06  min   1.79
+   4 threads: 8-bit SSE2 mask + palette     med   1.23  min   1.03
+   4 threads: cached ground + 32-bit RLE    med   1.46  min   1.30
+2560x1440 guests=1000 ground=3864 scenery=715 dirtyfrac=0.45
+   32-bit scalar key test                   med  10.83  min  10.54
+   32-bit SIMD mask                         med   2.07  min   2.02
+   32-bit RLE spans                         med   3.05  min   2.87
+   8-bit scalar key test + palette          med  10.80  min  10.35
+   8-bit SSE2 mask + palette                med   1.76  min   1.62
+   8-bit RLE spans + palette                med   3.74  min   3.62
+   cached ground + 32-bit RLE               med   2.56  min   2.33
+   cached ground + 8-bit SSE2 + palette     med   1.73  min   1.55
+   dirty 32px cells, 32-bit RLE             med   2.35  min   2.32
+   move+depth sort only                     med   0.01  min   0.01
+   palette expansion only                   med   0.91  min   0.89
+   2 threads: 32-bit RLE spans              med   2.16  min   2.00
+   2 threads: 8-bit SSE2 mask + palette     med   1.18  min   1.04
+   2 threads: cached ground + 32-bit RLE    med   1.58  min   1.28
+   4 threads: 32-bit RLE spans              med   2.19  min   1.87
+   4 threads: 8-bit SSE2 mask + palette     med   1.36  min   0.93
+   4 threads: cached ground + 32-bit RLE    med   1.70  min   1.37
+2560x1440 guests=5000 ground=3864 scenery=715 dirtyfrac=0.95
+   32-bit scalar key test                   med  12.42  min  11.77
+   32-bit SIMD mask                         med   2.47  min   2.33
+   32-bit RLE spans                         med   3.86  min   3.44
+   8-bit scalar key test + palette          med  11.32  min  10.99
+   8-bit SSE2 mask + palette                med   1.87  min   1.80
+   8-bit RLE spans + palette                med   4.01  min   3.94
+   cached ground + 32-bit RLE               med   3.07  min   2.87
+   cached ground + 8-bit SSE2 + palette     med   1.89  min   1.74
+   dirty 32px cells, 32-bit RLE             med   3.95  min   3.81
+   move+depth sort only                     med   0.03  min   0.03
+   palette expansion only                   med   0.96  min   0.91
+   2 threads: 32-bit RLE spans              med   2.13  min   2.06
+   2 threads: 8-bit SSE2 mask + palette     med   1.19  min   1.04
+   2 threads: cached ground + 32-bit RLE    med   1.90  min   1.77
+   4 threads: 32-bit RLE spans              med   2.56  min   2.06
+   4 threads: 8-bit SSE2 mask + palette     med   1.45  min   1.06
+   4 threads: cached ground + 32-bit RLE    med   2.09  min   1.71
+2560x1440 guests=10000 ground=3864 scenery=715 dirtyfrac=1.00
+   32-bit scalar key test                   med  13.21  min  12.89
+   32-bit SIMD mask                         med   3.03  min   2.83
+   32-bit RLE spans                         med   4.39  min   4.05
+   8-bit scalar key test + palette          med  12.20  min  11.84
+   8-bit SSE2 mask + palette                med   2.05  min   1.99
+   8-bit RLE spans + palette                med   4.59  min   4.44
+   cached ground + 32-bit RLE               med   3.90  min   3.52
+   cached ground + 8-bit SSE2 + palette     med   2.21  min   1.97
+   dirty 32px cells, 32-bit RLE             med   4.31  min   4.09
+   move+depth sort only                     med   0.05  min   0.05
+   palette expansion only                   med   0.94  min   0.90
+   2 threads: 32-bit RLE spans              med   2.53  min   2.36
+   2 threads: 8-bit SSE2 mask + palette     med   1.33  min   1.22
+   2 threads: cached ground + 32-bit RLE    med   2.37  min   1.95
+   4 threads: 32-bit RLE spans              med   2.84  min   2.41
+   4 threads: 8-bit SSE2 mask + palette     med   1.55  min   1.21
+   4 threads: cached ground + 32-bit RLE    med   2.56  min   2.13
